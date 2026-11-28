@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.bluesmales843_dev.twa",
+    "sha256_cert_fingerprints": ["43:80:CD:CC:BA:38:A3:F6:97:43:7D:98:BE:71:AF:98:CB:EE:69:8E:C7:F1:C3:29:DE:2F:5B:6E:67:14:AB:12"]
+  }
+}]
