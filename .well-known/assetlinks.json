@@ -2,7 +2,7 @@
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
-    "package_name": "io.github.bluesmales843_dev.twa",
-    "sha256_cert_fingerprints": ["43:80:CD:CC:BA:38:A3:F6:97:43:7D:98:BE:71:AF:98:CB:EE:69:8E:C7:F1:C3:29:DE:2F:5B:6E:67:14:AB:12"]
+    "package_name": "io.github.bluesmales843_dev.strukpom",
+    "sha256_cert_fingerprints": ["18:F8:48:17:79:4C:69:C3:31:87:6D:55:74:FF:BB:B9:1A:07:70:8F:B5:4C:E9:0E:FD:50:18:91:BB:63:77:DA"]
   }
 }]
